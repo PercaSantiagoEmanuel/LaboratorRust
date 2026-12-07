@@ -1,0 +1,1 @@
+C:\Users\emanu\Desktop\Rust\project_snake\target\debug\project_snake.exe: C:\Users\emanu\Desktop\Rust\project_snake\src\global.rs C:\Users\emanu\Desktop\Rust\project_snake\src\main.rs C:\Users\emanu\Desktop\Rust\project_snake\src\start_menu.rs

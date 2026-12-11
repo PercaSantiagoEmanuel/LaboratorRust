@@ -1,5 +1,6 @@
 mod global;
 mod start_menu;
+mod play_menu;
 
 use global::GameState;
 use macroquad::prelude::*;
@@ -18,10 +19,10 @@ async fn run() -> Result<(), Box<dyn Error + Send + Sync>> {
 
         match state {
             GameState::Start => start_menu::update_and_draw(&mut state, 0),
-            GameState::Playing => {
-                draw_text("JOCUL A INCEPUT!", 100.0, 100.0, 30.0, GREEN);
-            }
-            GameState::Options | GameState::Pause | GameState::GameOver => {}
+            GameState::Playing => play_menu::update_and_draw(&mut state, 0),
+            GameState::Options => {},
+            GameState::Pause => {},
+            GameState::GameOver => {}
         }
 
         next_frame().await;

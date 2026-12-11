@@ -7,8 +7,7 @@ pub enum GameState {
     GameOver,
 }
 
-#[derive(Clone, Copy, PartialEq)]
-pub struct Coordinates {
+#[derive(Clone, Copy, PartialEq)]pub struct Coordinates {
     pub x: i32,
     pub y: i32,
 }
